@@ -1,0 +1,58 @@
+/* обнулення стилів */
+@import url("reset.css");
+
+/* Локальне підключення шрифтів */
+@import url("fonts.css");
+
+body{
+	font-family: Lato, sans-serif;
+    font-weight: 700;
+}
+
+.furniture {
+  padding-top: 114px;
+  padding-bottom: 110px;
+  background: url("../img/Rectangle-1.jpg") no-repeat;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 30px;
+}
+.main-container {
+  max-width: 1390px;
+  margin: 0 auto;
+}
+.main-info {
+  padding-left: 500px;
+}
+
+.main-subtitle,
+.main-description {
+  font-size: 20px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+.main-title {
+  font-family: "Montserrat", sans-serif;
+  color: #2f302c;
+  font-size: 96px;
+  font-weight: 800;
+  line-height: 1.04;
+  text-decoration: none;
+  margin-bottom: 16px;
+}
+.main-title span {
+  font-weight: 700;
+  color: #2f302c;
+}
+.main-line {
+  border-bottom: 1px solid #2f302c;
+  max-width: 308px;
+  margin-bottom: 36px;
+}
+
+.main-text {
+  color: #7e7f7c;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.25;
+}
